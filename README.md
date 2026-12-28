@@ -9,6 +9,8 @@ Supports model selection, chatting, persistent system prompts, listing models, d
 
 ---
 
+## This library is not maintained, functions may no longer work due to updates in API endpoints by the providers.
+
 ## Installation
 
 1. **Install Ollama:**  
